@@ -1,0 +1,141 @@
+/* 🌍 Base Styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #f9fafb;
+  color: #111827;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border-radius: 8px;
+  font-family: inherit;
+}
+
+/* 🧭 Header */
+.app-header {
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.app-header a:hover {
+  color: #2563eb;
+}
+
+/* 🎛 Sidebar Filters */
+aside {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 16px;
+  transition: transform 0.3s ease;
+}
+
+aside:hover {
+  transform: scale(1.02);
+}
+
+aside select,
+aside input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+}
+
+/* 🛍 Product Cards */
+.product-card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  padding: 16px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+.product-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.product-card img:hover {
+  transform: scale(1.05);
+}
+
+.product-card h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 10px 0 6px;
+}
+
+.product-card p {
+  color: #374151;
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+.product-card button {
+  border: none;
+  padding: 9px 12px;
+  font-weight: 500;
+  border-radius: 8px;
+  transition: all 0.2s ease;
+}
+
+.product-card button:first-child {
+  background: #2563eb;
+  color: #fff;
+}
+
+.product-card button:first-child:hover {
+  background: #1e3a8a;
+  transform: scale(1.05);
+}
+
+.product-card button:last-child {
+  border: 1px solid #d1d5db;
+  color: #ef4444;
+  background: white;
+}
+
+.product-card button:last-child:hover {
+  background: #ef4444;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* 💫 Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.product-card {
+  animation: fadeIn 0.4s ease forwards;
+}
+
+/* 🔘 Buttons */
+button:active {
+  transform: scale(0.97);
+}
+
+/* 🧱 Layout */
+main {
+  padding: 20px 40px;
+}
